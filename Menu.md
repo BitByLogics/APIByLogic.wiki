@@ -1,0 +1,2 @@
+## General Information
+The Menu API is meant to make the hassle of creating Minecraft GUIs easier. From being able to create a Menu with code, or a configuration section. The JustAPI Menu API makes it easier than ever.
